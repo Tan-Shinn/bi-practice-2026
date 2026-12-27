@@ -12,3 +12,4 @@
 - Завершенный Pull request
 - Командная видеовизитка
 [Четыре схемы варианта 01] (variant-01.drawio)
+https://github.com/Tan-Shinn/bi-practice-2026/pull/1
